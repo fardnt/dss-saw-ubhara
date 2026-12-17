@@ -126,7 +126,7 @@ norm_matrix, ranking_df = calculate_saw(df, alt_col, criteria_cols, criteria_typ
 # 3. USER INTERFACE SUBSYSTEM (Dashboard Utama)
 # ==============================================================================
 # Ringkasan Bobot Terkini
-st.subheader("⚖️ Distribusi Bobot Kriteria Aktif (Ternormalisasi)")
+st.subheader("Distribusi Bobot Kriteria Aktif (Ternormalisasi)")
 weight_summary_df = pd.DataFrame({
     "Kriteria": criteria_cols,
     "Sifat": [criteria_types[c] for c in criteria_cols],
